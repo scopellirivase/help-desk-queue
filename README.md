@@ -11,9 +11,14 @@ simulation of one day with one and two agents.
 ```
 helpdesk-queue-cpp/
 ├── src/
-│   └── main.cpp             the whole program (Ticket, TicketQueue, ActionStack, HelpDesk, commands, tests)
+│   └── main.cpp
 ├── data/
-│   └── sample_day.csv       a sample day of 40 tickets
+│   └── sample_day.csv
+├── media/
+│   ├── closing.csv
+│   ├── closing_loadfile.csv
+│   ├── sample.png
+│   └── sample_loadfile.png
 └── README.md
 ```
 
