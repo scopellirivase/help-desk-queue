@@ -136,7 +136,7 @@ class Action {
     public:
         char type;          // A = add, S = serve, C = cancel
         Ticket ticket;
-        int pos;            // old position (cancel)
+        int pos;
 };
 
 class ActionStack {
@@ -215,7 +215,7 @@ class HelpDesk {
             return s;
         }
 
-        // ---------- 1: files (CSV: arrival_minute,student_name,category,minutes_needed) ----------
+        // ---------- 1: files ----------
         vector<string> parseCSVLine(const string& line) {
             vector<string> cells;
             string currentCell = "";
@@ -280,7 +280,7 @@ class HelpDesk {
                 day[i].id = nextId++;
                 queue.enqueue(day[i]);
             }
-            undoStack.clear();              // loaded tickets are not agent actions
+            undoStack.clear();
             loadedCount = day.size();
             return true;
         }
