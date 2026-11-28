@@ -94,8 +94,10 @@ The header line and any bad line are skipped and counted when loading.
 
 ## Sample session
 
+### Manual ticket creation
 ![Sample session - adding tickets manually](media/sample.png)
 
+### Ticket file loading
 ![Sample session - loading tickets file](media/sample_loadfile.png)
 
 ## Tests
