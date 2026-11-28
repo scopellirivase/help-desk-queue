@@ -94,42 +94,9 @@ The header line and any bad line are skipped and counted when loading.
 
 ## Sample session
 
-```
-> add Maria Lopez | Wi-Fi | 15
-Added ticket #1 Maria Lopez, Wi-Fi, 15 min (position 1)
-> add James Smith | Printer | 25
-Added ticket #2 James Smith, Printer, 25 min (position 2)
-> add Aisha Khan | Password | 5
-Added ticket #3 Aisha Khan, Password, 5 min (position 3)
-> print
-Pos  ID    Student             Category      Minutes
-1    1     Maria Lopez         Wi-Fi         15
-2    2     James Smith         Printer       25
-3    3     Aisha Khan          Password      5
-Waiting: 3 tickets, 45 minutes
-> search id 3
-Ticket #3 (Aisha Khan, Password) is at position 3 of 3, estimated wait 40 min
-> search name smith
-Ticket #2 (James Smith, Printer) is at position 2 of 3, estimated wait 15 min
-> cancel 2
-Cancelled ticket #2
-> undo
-Undid cancel: ticket #2 James Smith, Printer, 25 min is back at position 2
-> serve
-Serving ticket #1 Maria Lopez, Wi-Fi, 15 min
-> undo
-Undid serve: ticket #1 Maria Lopez, Wi-Fi, 15 min is back at the front
-> undo
-Undid add: removed ticket #3 Aisha Khan, Password, 5 min
-> undo
-Undid add: removed ticket #2 James Smith, Printer, 25 min
-> print
-Pos  ID    Student             Category      Minutes
-1    1     Maria Lopez         Wi-Fi         15
-Waiting: 1 tickets, 15 minutes
-> save closing.csv
-Saved 1 waiting tickets to closing.csv
-```
+![Sample session - adding tickets manually](media/sample.png)
+
+![Sample session - loading tickets file](media/sample_loadfile.png)
 
 ## Tests
 
